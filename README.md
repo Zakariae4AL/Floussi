@@ -7,6 +7,20 @@ Everything is stored locally on your computer: no account, no server.
 spending by category and a 6-month chart · monthly budgets with over-budget warnings ·
 search & filters · CSV export (opens in Excel) · light & dark mode · press **N** anywhere to add a transaction.
 
+![Adding an expense, searching transactions and checking budgets in Floussi](docs/demo.gif)
+
+## Screenshots
+
+| Overview | Overview (dark mode) |
+|---|---|
+| ![Monthly overview with balance, spending by category and a 6-month chart](docs/screenshots/overview-light.png) | ![The same overview in dark mode](docs/screenshots/overview-dark.png) |
+| **Transactions** | **Add a transaction** (press N) |
+| ![Transactions grouped by day with search and filters](docs/screenshots/transactions.png) | ![The new transaction form with amount, category chips and note](docs/screenshots/add-transaction.png) |
+| **Budgets** | **Categories** |
+| ![Monthly budgets with an over-budget warning](docs/screenshots/budgets.png) | ![Spending and income categories with emoji and colors](docs/screenshots/categories.png) |
+
+*Screenshots use sample data.*
+
 ---
 
 ## 1. Set up Windows (one time)
